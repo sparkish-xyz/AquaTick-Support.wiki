@@ -12,11 +12,21 @@ If you allow Apple Health access, AquaTick may read and write water intake data 
 
 If you allow notifications, AquaTick may schedule local reminders on your device. Notification settings can be changed in iOS Settings or inside the app.
 
+## Third-Party Services
+
+AquaTick uses RevenueCat to process purchases and subscription status.
+
+AquaTick uses Google Mobile Ads to show ads to users without an active subscription.
+
+AquaTick uses Firebase Analytics and Crashlytics to understand app usage and diagnose crashes.
+
 ## Data Sharing
 
-AquaTick does not require a user account, does not sell personal data, and does not use third-party advertising or analytics SDKs.
+AquaTick does not require a user account and does not sell personal data.
 
 Hydration and settings data are used to provide app features such as widgets, Live Activities, Apple Watch logging, reminders, and optional Apple Health sync.
+
+Third-party services may process purchase, subscription, advertising, analytics, and crash diagnostic data as needed to provide subscriptions, ads, analytics, and crash reporting.
 
 ## Your Choices
 
